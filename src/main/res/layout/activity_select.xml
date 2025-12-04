@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/splash_2"
+    tools:context=".ResultsActivity">
+
+    <View
+        android:id="@+id/backView3"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:background="#3F51B5"
+        />
+    
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Inicio"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_margin="20dp"
+        android:background="@drawable/rounded_corners_card"
+        android:elevation="6dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical" >
+
+        <TextView
+            android:id="@+id/message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="0dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="0dp"
+            android:gravity="center_horizontal"
+            android:text="Estas son las películas y series más actuales"
+            android:textColor="#101010"
+            android:textSize="20sp"
+            android:visibility="invisible" />
+
+            <TableLayout
+                android:id="@+id/buttonContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="20dp"
+                android:gravity="center_horizontal">
+            </TableLayout>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/purple_200"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnAddMovie"
+            android:layout_width="0dp"
+            android:layout_height="64dp"
+            android:layout_weight="1"
+            android:background="@drawable/taskbar_button_background"
+            android:contentDescription="Añadir película o serie"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/add_movie" />
+
+        <ImageButton
+            android:id="@+id/btnQueryActorByName"
+            android:layout_width="0dp"
+            android:layout_height="64dp"
+            android:layout_weight="1"
+            android:background="@drawable/taskbar_button_background"
+            android:contentDescription="Buscar por nombre completo del actor"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/user" />
+
+
+        <ImageButton
+            android:id="@+id/btnRecentMovie"
+            android:layout_width="0dp"
+            android:layout_height="64dp"
+            android:layout_weight="1"
+            android:background="@drawable/taskbar_button_background"
+            android:contentDescription="Buscar por apellido del actor"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/recent" />
+
+        <ImageButton
+            android:id="@+id/btnSrchMovie"
+            android:layout_width="0dp"
+            android:layout_height="64dp"
+            android:layout_weight="1"
+            android:background="@drawable/taskbar_button_background"
+            android:contentDescription="Buscar por película o serie"
+            android:padding="8dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/movie" />
+    </LinearLayout>
+
+</RelativeLayout>
