@@ -1,6 +1,3 @@
-Here’s a README draft for `franrivas19/App_Doblaje`:
-
-````markdown name=README.md
 # App_Doblaje
 
 Aplicación Android desarrollada en Kotlin para registrar y gestionar series y películas, junto con los actores de doblaje que participan en ellas. La app está orientada al doblaje castellano y permite navegar por distintos flujos de búsqueda, selección y consulta de resultados.
@@ -57,4 +54,3 @@ El proyecto contiene una estructura Android clásica basada en Activities y recu
 ## Licencia
 
 No se ha especificado una licencia en el repositorio.
-````
